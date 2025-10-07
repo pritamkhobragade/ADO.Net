@@ -1,0 +1,8 @@
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\bin\Debug\DataTableADO_Net.exe.config
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\bin\Debug\DataTableADO_Net.exe
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\bin\Debug\DataTableADO_Net.pdb
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\obj\Debug\DataTableADO_Net.csproj.AssemblyReference.cache
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\obj\Debug\DataTableADO_Net.csproj.CoreCompileInputs.cache
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\obj\Debug\DataTableADO_Net.exe
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\obj\Debug\DataTableADO_Net.pdb
+E:\coder\ADO.Net\DataTableADO_Net\DataTableADO_Net\obj\Debug\DataTableADO_Net.exe.config

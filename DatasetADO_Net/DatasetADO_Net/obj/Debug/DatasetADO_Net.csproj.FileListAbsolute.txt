@@ -1,0 +1,8 @@
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\bin\Debug\DatasetADO_Net.exe.config
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\bin\Debug\DatasetADO_Net.exe
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\bin\Debug\DatasetADO_Net.pdb
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\obj\Debug\DatasetADO_Net.csproj.AssemblyReference.cache
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\obj\Debug\DatasetADO_Net.csproj.CoreCompileInputs.cache
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\obj\Debug\DatasetADO_Net.exe
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\obj\Debug\DatasetADO_Net.pdb
+E:\coder\ADO.Net\DatasetADO_Net\DatasetADO_Net\obj\Debug\DatasetADO_Net.exe.config

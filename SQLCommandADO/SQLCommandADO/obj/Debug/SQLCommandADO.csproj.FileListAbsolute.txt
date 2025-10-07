@@ -1,0 +1,8 @@
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\bin\Debug\SQLCommandADO.exe.config
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\bin\Debug\SQLCommandADO.exe
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\bin\Debug\SQLCommandADO.pdb
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\obj\Debug\SQLCommandADO.csproj.AssemblyReference.cache
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\obj\Debug\SQLCommandADO.csproj.CoreCompileInputs.cache
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\obj\Debug\SQLCommandADO.exe
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\obj\Debug\SQLCommandADO.pdb
+E:\coder\ADO.Net\SQLCommandADO\SQLCommandADO\obj\Debug\SQLCommandADO.exe.config

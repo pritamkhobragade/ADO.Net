@@ -1,0 +1,8 @@
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\bin\Debug\sqlDataReaderDemo.exe.config
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\bin\Debug\sqlDataReaderDemo.exe
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\bin\Debug\sqlDataReaderDemo.pdb
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\obj\Debug\sqlDataReaderDemo.csproj.AssemblyReference.cache
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\obj\Debug\sqlDataReaderDemo.csproj.CoreCompileInputs.cache
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\obj\Debug\sqlDataReaderDemo.exe
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\obj\Debug\sqlDataReaderDemo.pdb
+E:\coder\ADO.Net\sqlDataReaderDemo\sqlDataReaderDemo\obj\Debug\sqlDataReaderDemo.exe.config

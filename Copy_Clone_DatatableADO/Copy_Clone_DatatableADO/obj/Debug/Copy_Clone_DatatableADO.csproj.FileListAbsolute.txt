@@ -1,0 +1,8 @@
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\bin\Debug\Copy_Clone_DatatableADO.exe.config
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\bin\Debug\Copy_Clone_DatatableADO.exe
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\bin\Debug\Copy_Clone_DatatableADO.pdb
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\obj\Debug\Copy_Clone_DatatableADO.csproj.AssemblyReference.cache
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\obj\Debug\Copy_Clone_DatatableADO.csproj.CoreCompileInputs.cache
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\obj\Debug\Copy_Clone_DatatableADO.exe
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\obj\Debug\Copy_Clone_DatatableADO.pdb
+E:\coder\ADO.Net\Copy_Clone_DatatableADO\Copy_Clone_DatatableADO\obj\Debug\Copy_Clone_DatatableADO.exe.config

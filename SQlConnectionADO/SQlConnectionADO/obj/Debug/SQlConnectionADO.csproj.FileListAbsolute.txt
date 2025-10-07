@@ -1,0 +1,8 @@
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\bin\Debug\SQlConnectionADO.exe.config
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\bin\Debug\SQlConnectionADO.exe
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\bin\Debug\SQlConnectionADO.pdb
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\obj\Debug\SQlConnectionADO.csproj.AssemblyReference.cache
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\obj\Debug\SQlConnectionADO.csproj.CoreCompileInputs.cache
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\obj\Debug\SQlConnectionADO.exe
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\obj\Debug\SQlConnectionADO.pdb
+E:\coder\ADO.Net\SQlConnectionADO\SQlConnectionADO\obj\Debug\SQlConnectionADO.exe.config

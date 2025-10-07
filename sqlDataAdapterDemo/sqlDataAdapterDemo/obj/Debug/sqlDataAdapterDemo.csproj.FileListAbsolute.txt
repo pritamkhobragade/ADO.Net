@@ -1,0 +1,8 @@
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\obj\Debug\sqlDataAdapterDemo.csproj.AssemblyReference.cache
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\obj\Debug\sqlDataAdapterDemo.csproj.CoreCompileInputs.cache
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\bin\Debug\sqlDataAdapterDemo.exe.config
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\bin\Debug\sqlDataAdapterDemo.exe
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\bin\Debug\sqlDataAdapterDemo.pdb
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\obj\Debug\sqlDataAdapterDemo.exe
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\obj\Debug\sqlDataAdapterDemo.pdb
+E:\coder\ADO.Net\sqlDataAdapterDemo\sqlDataAdapterDemo\obj\Debug\sqlDataAdapterDemo.exe.config
